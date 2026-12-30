@@ -4,6 +4,23 @@ Top-print artwork for a full-size QWERTZ keyboard
 Choose Phosphor (page 1) or Sandstone (page 2). The A4 design sheets
 show the assembled layout. Only the keycaps are included in the artwork.
 
+Interactive 3D preview
+
+The viewer/ folder contains a Three.js model of the 105-key layout.
+Switch between Phosphor and Sandstone, rotate the keyboard, and hover
+over a key to inspect its print. The case and cap profiles are illustrative.
+
+From the repository root, run these commands with Node.js 22.12 or newer.
+
+    cd viewer
+    npm ci
+    npm run dev
+
+Run npm run build in viewer/ to create a self-contained dist/index.html.
+GitHub Actions builds and deploys the viewer on every push to main.
+Select GitHub Actions under Settings > Pages > Source once to enable it.
+See viewer/README.md for deployment details and controls.
+
 For the print shop
 
 1. Open the selected folder and its key-index.csv in UTF-8. Each numbered
